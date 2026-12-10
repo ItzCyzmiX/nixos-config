@@ -2,6 +2,8 @@
 
 {
   environment.systemPackages = with pkgs; [
+    # Bun
+    bun
     # Rust
     cargo
     clippy

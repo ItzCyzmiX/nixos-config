@@ -1,0 +1,88 @@
+/* vague — minimal rofi theme
+ * palette: vague.nvim (bg/inactiveBg/fg/floatBorder/line/comment from the
+ * official config; keyword/visual/error from the colorscheme's accents) */
+
+* {
+    bg:        #141415;
+    bg-alt:    #1c1c24;
+    line:      #252530;
+    border:    #878787;
+    fg:        #cdcdcd;
+    comment:   #606079;
+    accent:    #6e94b2;
+    visual:    #333738;
+    urgent:    #d8647e;
+
+    background-color: transparent;
+    text-color:       @fg;
+    font:             "JetBrainsMono Nerd Font 11";
+}
+
+window {
+    width:            480px;
+    background-color: @bg;
+    border:           1px;
+    border-color:     @line;
+    border-radius:    0;
+}
+
+mainbox {
+    padding:  12px;
+    spacing:  8px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    padding:          8px 10px;
+    spacing:          8px;
+    background-color: @bg-alt;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent;
+}
+
+entry {
+    placeholder:       "search";
+    placeholder-color: @comment;
+    cursor-color:      @fg;
+}
+
+listview {
+    lines:        8;
+    columns:      1;
+    scrollbar:    false;
+    fixed-height: true;
+    spacing:      2px;
+}
+
+element {
+    padding: 6px 10px;
+    spacing: 8px;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+element selected.normal {
+    background-color: @visual;
+    text-color:       @accent;
+}
+
+element normal.urgent,
+element selected.urgent {
+    text-color: @urgent;
+}
+
+element-icon {
+    size: 1.1em;
+}
+
+element-text {
+    highlight:  bold #6e94b2;
+    text-color: inherit;
+}

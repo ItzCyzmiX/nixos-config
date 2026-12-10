@@ -6,5 +6,6 @@
     ./desktop.nix
     ./apps.nix
     ./cli.nix
+    ./display.nix
   ];
 }
