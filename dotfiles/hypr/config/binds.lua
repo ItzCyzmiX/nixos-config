@@ -1,6 +1,5 @@
 local mainMod = "SUPER"
-
-local launchPrefix = "uwsm app -- " -- if you are not using UWSM, make this empty (e.g. "")
+local launchPrefix = "uwsm app -- "
 
 -- AZERTY fix: the number-row keys emit symbols (& é " ' ...) without Shift, so
 -- binding to the digit characters fails. Bind by physical keycode instead.
@@ -57,43 +56,32 @@ end
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag())
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize())
 
--- Zoom
-local function zoomfunction(value)
-    local zoomvalue = hl.get_config("cursor:zoom_factor")
-    if (zoomvalue + value) > 3.0 then
-        hl.config({ cursor = { zoom_factor = 3.0 } })
-    elseif (zoomvalue + value) < 1.0 then
-        hl.config({ cursor = { zoom_factor = 1.0 } })
-    else
-        hl.config({ cursor = { zoom_factor = zoomvalue + value } })
+-- Make floating
+hl.bind(mainMod .. " + SHIFT + F", function()
+    hl.dispatch(hl.dsp.window.float({ action = "toggle" }))
+    local win = hl.get_active_window()
+    if win and win.floating then
+        hl.dispatch(hl.dsp.window.resize({ x = 1200, y = 800 }))
+        hl.dispatch(hl.dsp.window.center())
     end
-end
-hl.bind(mainMod .. " + Minus", function() zoomfunction(-0.3) end, { repeating = true })
-hl.bind(mainMod .. " + Plus", function() zoomfunction(0.3) end, { repeating = true })
-
---# Zoom with keypad
-hl.bind(mainMod .. " + code:82", function() zoomfunction(-0.3) end, { repeating = true })
-hl.bind(mainMod .. " + code:86", function() zoomfunction(0.3) end, { repeating = true })
-
+end)
 
 ------------------
 ---- LAUNCHER ----
 ------------------
-
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(launchPrefix .. TERMINAL))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(launchPrefix .. FILE_MANAGER))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(launchPrefix .. BROWSER))
 hl.bind("CONTROL + ALT + Delete", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e btop"))
-
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(launchPrefix .. "rofi -show drun -show-icons -theme vague"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd(launchPrefix .. "qs -n -p ~/.config/quickshell/PowerMenu.qml"))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. ' --title "recorder" record'))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd('pkill -f "' .. TERMINAL .. ' --title recorder"'))
+
 ---------------------------
 ---- HARDWARE CONTROLS ----
 ---------------------------
-
 -- Audio
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"),
     { locked = true, repeating = true })
@@ -115,7 +103,6 @@ hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl set 15%-"), { lo
 -------------------
 ---- UTILITIES ----
 -------------------
-
 -- Screen Capture
 hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("hyprpicker -a -n"))
 hl.bind("Print", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | wl-copy"))
@@ -124,11 +111,9 @@ hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd("grim - | wl-copy"))
 -- Theming and Wallpaper
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd(launchPrefix .. "qs -n -p ~/.config/quickshell/WallpaperPicker.qml"))
 
-
 -------------------------------
 ---- WORKSPACES & MONITORS ----
 -------------------------------
-
 -- Focus on monitors
 hl.bind(mainMod .. " + " .. digitCode(1), hl.dsp.focus({ monitor = MONITOR1 }))
 hl.bind(mainMod .. " + " .. digitCode(2), hl.dsp.focus({ monitor = MONITOR2 }))
@@ -138,12 +123,7 @@ hl.bind(mainMod .. " + " .. digitCode(3), hl.dsp.focus({ monitor = MONITOR3 }))
 -- Absolute
 for i = 1, NUM_WPM do
     local key = i % 10
-    hl.bind(mainMod .. " + ALT + " .. digitCode(key), hl.dsp.focus({ workspace = i }))
-end
--- Relative
-for i = 1, NUM_WPM do
-    local key = i % 10
-    hl.bind(mainMod .. " + CONTROL + " .. digitCode(key), hl.dsp.focus({ workspace = "m~" .. i }))
+    hl.bind(mainMod .. " + " .. digitCode(key), hl.dsp.focus({ workspace = i }))
 end
 
 -- Move to adjacent workspaces and next empty on a given monitor
@@ -156,7 +136,3 @@ hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "m-1" }))
 hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "m+1" }))
 hl.bind(mainMod .. " + CONTROL + mouse_up", hl.dsp.focus({ workspace = "m-1" }))
 hl.bind(mainMod .. " + CONTROL + mouse_down", hl.dsp.focus({ workspace = "m+1" }))
-
--- Special workspace (scratchpad)
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special" }))
-hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special())

@@ -6,7 +6,5 @@
       withVencord = true;
       withOpenASAR = true;
     })
-    lutris
-    vlc
   ];
 }

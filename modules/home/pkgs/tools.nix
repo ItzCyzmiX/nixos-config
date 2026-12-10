@@ -2,10 +2,12 @@
 
 {
   environment.systemPackages = with pkgs; [
+    wl-screenrec
+    libnotify
     btop
     fastfetch
     jq
-    pulseaudio # CLI tools like pactl
+    pulseaudio
     starship
     unzip
     wget

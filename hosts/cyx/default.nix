@@ -1,8 +1,8 @@
-# Host-specific settings for "cyx". Everything reusable lives in ../../modules.
 { ... }:
 
 {
   imports = [
+    ./core.nix
     ./hardware-configuration.nix
     ../../modules
   ];

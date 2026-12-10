@@ -3,8 +3,9 @@
 {
   imports = [
     ./audio.nix
-    ./power.nix
+    ./display.nix
     ./input.nix
-    ./printing.nix
+    ./power.nix
+    ./keyring.nix
   ];
 }

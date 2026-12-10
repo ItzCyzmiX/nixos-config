@@ -2,10 +2,7 @@
 
 {
   imports = [
-    ./core
-    ./hardware
-    ./desktop
-    ./programs
-    ./packages
+    ./home
+    ./sys
   ];
 }
