@@ -11,5 +11,9 @@
     starship
     unzip
     wget
+    grim
+    slurp
+    wl-clipboard
+    hyprpicker
   ];
 }
