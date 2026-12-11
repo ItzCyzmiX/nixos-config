@@ -15,6 +15,8 @@
       url = "github:uiriansan/SilentSDDM";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # broken
+    # nix-crab.url = "path:/home/cyzmix/steamlauncher";
   };
 
   outputs =
@@ -35,6 +37,12 @@
               trusted-public-keys = [ "nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4=" ];
             };
           }
+          # inputs.nix-crab.nixosModules.default
+          # {
+          #   programs.nix-crab = {
+          #     slssteam.enable = true;
+          #   };
+          # }
         ];
       };
     };
