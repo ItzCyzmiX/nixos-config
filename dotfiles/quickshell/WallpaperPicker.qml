@@ -17,8 +17,7 @@ ShellRoot {
     readonly property int radius: 0           // 0 = sharp; raise for a softer bar
     // ────────────────────────────────────────────────────────────────
 
-    readonly property string wallDir: Quickshell.env("QS_WALLPAPER_DIR") || (Quickshell.env("HOME") + "/Pictures/wallpapers")
-    readonly property string currWall: Quickshell.execDetached(["awww", "query", "|", "awk", "-F'currently displaying: image: ' '{print $2}'"])
+    readonly property string wallDir: Quickshell.env("QS_WALLPAPER_DIR") || (Quickshell.workingDirectory + "/nixos-config/assets/wallpapers")
 
     FolderListModel {
         id: walls
@@ -85,7 +84,7 @@ ShellRoot {
                 width: parent.width
                 height: 420
                 model: walls
-                pathItemCount: Math.min(7, Math.max(1, walls.count))
+                pathItemCount: walls.count
                 preferredHighlightBegin: 0.5
                 preferredHighlightEnd: 0.5
                 highlightRangeMode: PathView.StrictlyEnforceRange
@@ -93,12 +92,20 @@ ShellRoot {
                 snapMode: PathView.SnapOneItem
                 focus: false
 
+                // horizontal distance between card centers (card is 350 wide)
+                readonly property real cardSpacing: 290
+                // path grows with the wallpaper count, but never exceeds the screen
+                readonly property real pathLen: Math.min(width, Math.max(1, walls.count) * cardSpacing)
+                // keep the (possibly shorter) path centered
+                readonly property real pathStart: (width - pathLen) / 2
+
                 path: Path {
-                    startX: 0
+                    startX: carousel.pathStart
                     startY: carousel.height / 2
                     PathAttribute {
                         name: "z"
                         value: 0
+
                     }
                     PathAttribute {
                         name: "sc"
@@ -109,7 +116,7 @@ ShellRoot {
                         value: 0.35
                     }
                     PathLine {
-                        x: carousel.width / 2
+                        x: carousel.pathStart + carousel.pathLen / 2
                         y: carousel.height / 2
                     }
                     PathAttribute {
@@ -125,7 +132,7 @@ ShellRoot {
                         value: 1.0
                     }
                     PathLine {
-                        x: carousel.width
+                        x: carousel.pathStart + carousel.pathLen
                         y: carousel.height / 2
                     }
                     PathAttribute {

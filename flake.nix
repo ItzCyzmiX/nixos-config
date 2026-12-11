@@ -3,11 +3,18 @@
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
+
     sonora = {
       url = "github:sonorahq/sonora/stable";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
     nix-gaming.url = "github:fufexan/nix-gaming";
+
+    silentSDDM = {
+      url = "github:uiriansan/SilentSDDM";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

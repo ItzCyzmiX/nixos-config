@@ -10,5 +10,6 @@
     ./tools.nix
     ./sddm.nix
     ./fonts.nix
+    ./theme.nix
   ];
 }
