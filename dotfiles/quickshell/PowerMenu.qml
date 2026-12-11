@@ -14,7 +14,7 @@ ShellRoot {
     readonly property color borderSubtle: "#2c2740"
     readonly property color fgPrimary: "#c7bfe6"
     readonly property color fgMuted: "#7a7296"
-    readonly property string fontFamily: "IoskeleyMono"
+    readonly property string fontFamily: "IoskeleyMono Nerd Mono"
 
     readonly property var actions: [
         {

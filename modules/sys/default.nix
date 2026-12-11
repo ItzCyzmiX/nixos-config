@@ -7,5 +7,6 @@
     ./input.nix
     ./power.nix
     ./keyring.nix
+    ./disks.nix
   ];
 }

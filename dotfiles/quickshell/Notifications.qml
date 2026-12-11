@@ -55,10 +55,14 @@ import QtQuick.Layouts
             border.width: 1
             border.color: "#bb9dbd"
 
-            SequentialAnimation {
-              id: closeAnim
-              NumberAnimation { target: card; property: "shrink"; to: 0; duration: 150; easing.type: Easing.InOutQuad }
-              onFinished: card.modelData.dismiss()
+            NumberAnimation {
+                id: closeAnim
+                target: card
+                property: "opacity"
+                to: 0
+                duration: 150
+                easing.type: Easing.OutQuad
+                onFinished: card.modelData.dismiss()
             }
 
             Timer {

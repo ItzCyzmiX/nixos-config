@@ -8,5 +8,6 @@
     ./sonora.nix
     ./steam.nix
     ./vlc.nix
+    ./localsend.nix
   ];
 }

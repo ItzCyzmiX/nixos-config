@@ -3,6 +3,7 @@
 {
   imports = [
     ./core.nix
+    ./hardware.nix
     ./hardware-configuration.nix
     ../../modules
   ];

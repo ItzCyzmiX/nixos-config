@@ -13,13 +13,15 @@ import QtQuick.Layouts
 ShellRoot {
     id: root
 
-    // Palette matching the dark marble & lavender engraving wallpaper
+    Notifications {}
+
+    // Vague colors
     readonly property color bgSurface: "#1a1726"
     readonly property color bgVoid: "#13111c"
     readonly property color borderSubtle: "#2c2740"
     readonly property color fgPrimary: "#c7bfe6"
     readonly property color fgMuted: "#7a7296"
-    readonly property string fontFamily: "DepartureMono Nerd Font"
+    readonly property string fontFamily: "IoskeleyMono Nerd Mono"
 
     // Keeps the default sink's volume/mute properties live
     PwObjectTracker {
