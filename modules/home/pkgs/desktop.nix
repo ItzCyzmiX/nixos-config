@@ -19,7 +19,6 @@
     hyprshutdown
     mpvpaper
     quickshell
-    rofi
     uwsm
 
     # Cursor

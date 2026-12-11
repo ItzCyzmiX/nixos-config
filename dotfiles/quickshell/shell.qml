@@ -14,6 +14,7 @@ ShellRoot {
     id: root
 
     Notifications {}
+    Osd {}
 
     // Vague colors
     readonly property color bgSurface: "#1a1726"

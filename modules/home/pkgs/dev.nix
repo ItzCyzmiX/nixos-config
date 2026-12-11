@@ -19,7 +19,6 @@
     nixfmt
     statix
     # Editors
-    neovim
     zed-editor
   ];
 }
