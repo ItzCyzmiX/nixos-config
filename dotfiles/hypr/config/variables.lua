@@ -1,9 +1,9 @@
--- Hyprland default apps
-
+-- Default apps
 TERMINAL        = "kitty"
 FILE_MANAGER    = "dolphin"
 BROWSER         = "firefox"
 EDITOR          = "zed"
+LAUNCHER        = "vicinae toggle"
 
 -- Monitors
 MONITOR1        = ""
@@ -12,4 +12,4 @@ MONITOR3        = ""
 PRIMARY_MONITOR = MONITOR1
 
 -- Workspaces
-NUM_WPM         = 5 -- Number of workspaces per monitor (Max 10)
+NUM_WPM         = 5

@@ -20,8 +20,3 @@ hl.animation({ leaf = "windows", enabled = true, speed = 3, spring = "easy", sty
 hl.animation({ leaf = "workspaces", enabled = true, speed = 5, bezier = "quick", style = "slidefade" })
 hl.animation({ leaf = "specialWorkspaceIn", enabled = true, speed = 2, bezier = "quick", style = "slide top" })
 hl.animation({ leaf = "specialWorkspaceOut", enabled = true, speed = 2, bezier = "quick", style = "slide bottom" })
-
--- hl.animation({ leaf = "layersOut", enabled = true, speed = 3, curve = "easeOut", bezier = "quick", style = "fade" })
--- hl.animation({ leaf = "fadeLayersOut", enabled = true, speed = 3, curve = "easeOut", bezier = "quick" })
-
-hl.layer_rule({ match = { namespace = "mpvpaper" }, animation = "fade" })

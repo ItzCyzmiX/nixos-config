@@ -1,16 +1,17 @@
-{ pkgs, ... }: {
-  fonts = {
-    packages = with pkgs; [
-      ioskeley-mono.nf
-      ioskeley-mono.term-nf
-    ];
-    fontconfig = {
-      enable = true;
-      defaultFonts = {
-        serif = [ "IoskeleyMono Nerd Font Mono" ];
-        sansSerif = [ "IoskeleyMono Nerd Font Mono" ];
-        monospace = [ "IoskeleyMonoTerm Nerd Font Mono" ];
-      };
+{ pkgs, ... }:
+
+{
+  home.packages = with pkgs; [
+    ioskeley-mono.nf
+    ioskeley-mono.term-nf
+  ];
+
+  fonts.fontconfig = {
+    enable = true;
+    defaultFonts = {
+      serif = [ "IoskeleyMono Nerd Font Mono" ];
+      sansSerif = [ "IoskeleyMono Nerd Font Mono" ];
+      monospace = [ "IoskeleyMonoTerm Nerd Font Mono" ];
     };
   };
 }

@@ -1,7 +1,5 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = [
-    pkgs.vlc
-  ];
+  home.packages = [ pkgs.vlc ];
 }

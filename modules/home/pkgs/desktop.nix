@@ -1,17 +1,15 @@
 { pkgs, ... }:
 
 {
-
-  # Lets Dolphin find applications outside of a Plasma session.
-  environment.etc."xdg/menus/applications.menu".source =
-    "${pkgs.kdePackages.plasma-workspace}/etc/xdg/menus/plasma-applications.menu";
-
-  programs.hyprland = {
+  # programs.hyprland (NixOS-only) now lives in modules/sys/hyprland.nix
+  wayland.windowManager.hyprland = {
     enable = true;
-    withUWSM = true;
+    systemd.variables = [ "--all" ];
+    package = null;
+    portalPackage = null;
   };
 
-  environment.systemPackages = with pkgs; [
+  home.packages = with pkgs; [
     # Hyprland ecosystem
     awww
     hypridle
@@ -19,10 +17,6 @@
     hyprshutdown
     mpvpaper
     quickshell
-    uwsm
-
-    # Cursor
-    catppuccin-cursors.mochaDark
 
     # Files and images
     kdePackages.dolphin

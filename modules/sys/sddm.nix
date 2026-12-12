@@ -8,10 +8,10 @@
     wayland.enable = true;
     theme = "default";
     backgrounds = {
-      "buildingsjp" = ../../../assets/wallpapers/buildingsjp.jpg;
+      "buildingsjp" = ../../assets/wallpapers/buildingsjp.jpg;
     };
     profileIcons = {
-      "cyzmix" = ../../../assets/pfp.png;
+      "cyzmix" = ../../assets/pfp.png;
     };
     settings = {
       "LoginScreen.LoginArea.Avatar" = {
@@ -24,6 +24,5 @@
         background = "buildingsjp.jpg";
       };
     };
-
   };
 }
