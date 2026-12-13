@@ -90,6 +90,7 @@ import QtQuick.Layouts
               ColumnLayout {
                 Layout.fillWidth: true
                 spacing: 5
+
                 Text {
                   visible: text !== ""
                   Layout.fillWidth: true
@@ -98,6 +99,7 @@ import QtQuick.Layouts
                   font.pixelSize: 18
                   font.bold: true
                   elide: Text.ElideRight
+                  maximumLineCount: 1
                 }
 
                 Text {
@@ -108,6 +110,7 @@ import QtQuick.Layouts
                   font.pixelSize: 16
                   font.bold: true
                   wrapMode: Text.WordWrap
+                  maximumLineCount: 5
                 }
               }
             }
