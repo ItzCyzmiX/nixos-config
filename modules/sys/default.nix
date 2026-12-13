@@ -3,6 +3,7 @@
 {
   imports = [
     ./shell.nix
+    ./steam.nix
     ./audio.nix
     ./display.nix
     ./input.nix
@@ -14,9 +15,7 @@
     ./sonora.nix
     ./localsend.nix
     ./home.nix
-    ./shell.nix
     ./hyprland.nix
-    ./gaming.nix
     ./vicinae.nix
     ./env.nix
   ];

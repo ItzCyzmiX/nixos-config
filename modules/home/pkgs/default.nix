@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./luatools.nix
     ./desktop.nix
     ./dev.nix
     ./gaming.nix
