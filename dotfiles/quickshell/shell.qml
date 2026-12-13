@@ -47,7 +47,7 @@ ShellRoot {
             left: 10
             right: 10
         }
-        implicitHeight: 28
+        implicitHeight: 30
         color: "transparent"
 
         Item {
@@ -109,8 +109,10 @@ ShellRoot {
                 anchors.centerIn: parent
                 color: root.bgSurface
                 implicitWidth: clockText.implicitWidth + 22
-                implicitHeight: clockText.implicitHeight + 8
+                implicitHeight: clockText.implicitHeight + 10
                 border.color: root.borderSubtle
+                border.width: 4
+
 
                 Text {
                     id: clockText
@@ -118,7 +120,7 @@ ShellRoot {
                     text: Qt.formatDateTime(clock.date, "HH:mm")
                     color: root.fgPrimary
                     font.family: root.fontFamily
-                    font.pixelSize: 18
+                    font.pixelSize: 17
                     font.bold: true
                 }
             }
@@ -138,9 +140,9 @@ ShellRoot {
 
                     visible: ready
                     implicitWidth: volLabel.implicitWidth + 24
-                    implicitHeight: volLabel.implicitHeight + 14
+                    implicitHeight: volLabel.implicitHeight + 13
                     color: root.bgSurface
-                    border.width: 1
+                    border.width: 2
                     border.color: root.borderSubtle
 
                     Text {
@@ -158,7 +160,8 @@ ShellRoot {
                         text: icon + " " + vol.pct + "%"
                         color: vol.muted ? root.fgMuted : root.fgPrimary
                         font.family: root.fontFamily
-                        font.pixelSize: 15
+                        font.pixelSize: 13
+                        font.bold: true
                     }
                 }
 
@@ -171,9 +174,9 @@ ShellRoot {
 
                     visible: ready
                     implicitWidth: batLabel.implicitWidth + 24
-                    implicitHeight: batLabel.implicitHeight + 12
+                    implicitHeight: batLabel.implicitHeight + 13
                     color: root.bgSurface
-                    border.width: 1
+                    border.width: 2
                     border.color: root.borderSubtle
 
                     Text {
@@ -191,7 +194,7 @@ ShellRoot {
                         text: icon + " " + batt.pct + "%"
                         color: batt.pluggedIn ? root.fgPrimary : (batt.pct <= 20 ? "#e0829d" : root.fgMuted)
                         font.family: root.fontFamily
-                        font.pixelSize: 14
+                        font.pixelSize: 13
                         font.bold: true
                     }
                 }
@@ -199,10 +202,10 @@ ShellRoot {
                 Rectangle {
                     id: trayChip
                     visible: trayRepeater.count > 0
-                    implicitWidth: trayRow.implicitWidth + 22
+                    implicitWidth: trayRow.implicitWidth + 30
                     implicitHeight: 30
                     color: root.bgSurface
-                    border.width: 1
+                    border.width: 2
                     border.color: root.borderSubtle
 
                     RowLayout {
