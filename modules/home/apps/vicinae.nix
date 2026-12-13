@@ -21,17 +21,14 @@
       };
       theme.dark.name = "vicinae-dark";
       rootSearch.searchFiles = false;
-      closeOnFocusLoss = false;
+      closeOnFocusLoss = true;
       pop_to_root_on_close = true;
       launcher_window = {
         opacity = 1.0;
         client_side_decorations.rounding = 0;
-        layer_shell.enabled = false;
+        layer_shell.enabled = true;
       };
       tray.enabled = false;
     };
-    extensions = with inputs.vicinae-extensions.packages.${pkgs.stdenv.hostPlatform.system}; [
-      nix
-    ];
   };
 }
