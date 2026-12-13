@@ -1,7 +1,0 @@
-hl.on("hyprland.start", function()
-    hl.exec_cmd("dbus-update-activation-environment --systemd --all WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
-    hl.exec_cmd("awww-daemon")
-    hl.exec_cmd("qs -d -n")
-    hl.exec_cmd("xwayland-satellite")
-    hl.exec_cmd("xhost +SI:localuser:root")
-end)
