@@ -29,8 +29,8 @@
       url = "github:vicinaehq/extensions";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # broken
-    # nix-crab.url = "path:/home/cyzmix/steamlauncher";
+    # fixed by nuexq
+    nix-crab.url = "path:/home/cyzmix/nix-crab";
   };
 
   outputs =
@@ -52,12 +52,6 @@
             };
           }
 
-          # inputs.nix-crab.nixosModules.default
-          # {
-          #   programs.nix-crab = {
-          #     slssteam.enable = true;
-          #   };
-          # }
         ];
       };
     };

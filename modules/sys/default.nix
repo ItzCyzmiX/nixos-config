@@ -18,5 +18,6 @@
     ./hyprland.nix
     ./gaming.nix
     ./vicinae.nix
+    ./env.nix
   ];
 }

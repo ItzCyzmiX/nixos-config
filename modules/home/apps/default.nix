@@ -9,6 +9,7 @@
     ./vlc.nix
     ./localsend.nix
     ./kitty.nix
+    ./fish.nix
     ./vicinae.nix
   ];
 }

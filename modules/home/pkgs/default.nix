@@ -6,6 +6,7 @@
     ./dev.nix
     ./gaming.nix
     ./tools.nix
+    ./starship.nix
     ./fonts.nix
     ./theme.nix
   ];

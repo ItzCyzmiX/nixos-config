@@ -15,7 +15,6 @@
     hypridle
     hyprlock
     hyprshutdown
-    mpvpaper
     quickshell
 
     # Files and images

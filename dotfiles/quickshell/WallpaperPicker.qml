@@ -7,15 +7,14 @@ import Quickshell.Wayland
 ShellRoot {
     id: root
 
-    // ───────────── THEME — swap these to match your bar ─────────────
-    readonly property color cBg: "#0b0a0f"   // backdrop / bar background
-    readonly property color cPanel: "#15131c"   // card + label surface
-    readonly property color cText: "#e8e2d4"   // main text
-    readonly property color cDim: "#6d6878"   // secondary text
-    readonly property color cAccent: "#b3123f"   // selection border / highlights
-    readonly property color cGhost: "#00e5ff"   // glitch offset layer
-    readonly property int radius: 0           // 0 = sharp; raise for a softer bar
-    // ────────────────────────────────────────────────────────────────
+    readonly property color cBg: "#0b0a0f"
+    readonly property color cPanel: "#15131c"
+    readonly property color cText: "#e8e2d4"
+    readonly property color cDim: "#6d6878"
+    readonly property color cAccent: "#b3123f"
+    readonly property color cGhost: "#00e5ff"
+    readonly property int radius: 0
+
 
     readonly property string wallDir: Quickshell.env("QS_WALLPAPER_DIR") || (Quickshell.workingDirectory + "/nixos-config/assets/wallpapers")
 

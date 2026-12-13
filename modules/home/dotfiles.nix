@@ -6,9 +6,6 @@ let
 in
 {
   xdg.configFile = {
-    "kitty".source = link "kitty";
-    "nvim".source = link "nvim";
-    "fish".source = link "fish";
     "quickshell".source = link "quickshell";
 
     "hypr/hyprland.lua".source = link "hypr/hyprland.lua";

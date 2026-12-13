@@ -9,7 +9,6 @@
     fastfetch
     jq
     pulseaudio
-    starship
     unzip
     wget
     grim
