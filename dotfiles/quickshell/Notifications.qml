@@ -30,6 +30,8 @@ import QtQuick.Layouts
       implicitWidth: 380
       implicitHeight: Math.max(1, columm.implicitHeight)
       color: "transparent"
+
+      WlrLayershell.layer: WlrLayer.Overlay
       exclusionMode: ExclusionMode.Ignore
 
       ColumnLayout {
