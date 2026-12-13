@@ -6,7 +6,6 @@
     wl-screenrec
     libnotify
     btop
-    fastfetch
     jq
     pulseaudio
     unzip

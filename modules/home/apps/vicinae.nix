@@ -13,6 +13,7 @@
       enable = true;
       autoStart = true;
     };
+    enableFirefoxIntegration = true;
     settings = {
       faviconService = "twenty";
       font.normal = {
