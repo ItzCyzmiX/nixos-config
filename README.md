@@ -1,5 +1,5 @@
 # Screenshots
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8472d972-6ec9-492b-9526-305109b41e5e" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/554d5f56-c150-46e9-a958-2d0db19c1280" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc9855c3-533e-4593-b931-3f11cc7fe744" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ae4d2d04-3f46-4e15-ae8d-b7dcf6030dd6" />
 
