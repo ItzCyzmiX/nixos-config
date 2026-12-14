@@ -4,7 +4,10 @@
   # programs.hyprland (NixOS-only) now lives in modules/sys/hyprland.nix
   wayland.windowManager.hyprland = {
     enable = true;
-    systemd.variables = [ "--all" ];
+    systemd = {
+      enable = false;
+      variables = [ "--all" ];
+    };
     package = null;
     portalPackage = null;
   };
@@ -18,7 +21,8 @@
     quickshell
 
     # Files and images
-    kdePackages.dolphin
+    nautilus
     qimgv
   ];
+
 }

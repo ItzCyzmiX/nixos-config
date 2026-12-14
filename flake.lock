@@ -362,6 +362,7 @@
         "nixpkgs": "nixpkgs_3",
         "silentSDDM": "silentSDDM",
         "sonora": "sonora",
+        "vague-gtk-src": "vague-gtk-src",
         "vicinae": "vicinae",
         "vicinae-extensions": "vicinae-extensions"
       }
@@ -540,6 +541,22 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "vague-gtk-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1783679913,
+        "narHash": "sha256-eEP4r/0Kb7RyB45pSe47bHwAx40gG/3XWGlr/UB7g4g=",
+        "owner": "vague-theme",
+        "repo": "vague-gtk",
+        "rev": "e5180198074932c1fcca904fa150866a04908e8e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vague-theme",
+        "repo": "vague-gtk",
         "type": "github"
       }
     },

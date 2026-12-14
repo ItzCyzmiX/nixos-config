@@ -31,6 +31,11 @@
     };
     # fixed by nuexq
     nix-crab.url = "path:/home/cyzmix/nix-crab";
+
+    vague-gtk-src = {
+      url = "github:vague-theme/vague-gtk";
+      flake = false;
+    };
   };
 
   outputs =

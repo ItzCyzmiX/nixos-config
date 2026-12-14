@@ -66,9 +66,9 @@ hl.window_rule({ match = { class = "^(.*swash)$", title = "^(Swash)$" }, min_siz
 
 hl.window_rule({
     match = {
-        class = "^(org\\.kde\\.dolphin)$",
+        class = "^(org\\.gnome\\.Nautilus)$",
         title =
-        "negative:^(Moving.*|Create New.*|Extract.*|Compress.*|Copying.*|Progress.*|Configure.*|Properties.*|Choose\\sApplication.*)$",
+        "negative:^(File Operations|Properties|Preferences|Open With|Compress|Extract.*|Create New.*|New Folder|Rename.*)$",
     },
     float = true,
     size = { "max(monitor_w, monitor_h)*0.50", "min(monitor_w, monitor_h)*0.55" },
@@ -76,9 +76,8 @@ hl.window_rule({
         "max(20, min(cursor_x - (window_w*0.50), monitor_w - window_w + 20))",
         "max(20, min(cursor_y - 50, monitor_h - window_h + 20))"
     },
+    opacity = "0.96 0.96",
 })
-
-
 local terminals = "^(kitty|ghostty|[Kk]onsole|Alacritty|gnome-terminal|xfce[0-9]?-terminal)$"
 
 hl.window_rule({ match = { class = "^(firefox|zen)$" }, opacity = "1.0 override" })
