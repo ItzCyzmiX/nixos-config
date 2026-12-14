@@ -5,6 +5,7 @@
     ./shell.nix
     ./steam.nix
     ./audio.nix
+    ./fluxer.nix
     ./display.nix
     ./input.nix
     ./power.nix

@@ -2,6 +2,7 @@
 
 {
   imports = [
+
     ./defaultapps.nix
     ./fastfetch.nix
     ./discord.nix
