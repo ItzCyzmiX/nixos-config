@@ -19,5 +19,6 @@
     ./hyprland.nix
     ./vicinae.nix
     ./env.nix
+    ./nh.nix
   ];
 }

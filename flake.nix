@@ -44,10 +44,13 @@
       nixpkgs,
       ...
     }:
+    let
+      username = "cyzmix";
+    in
     {
       nixosConfigurations.cyx = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
-        specialArgs = { inherit inputs; };
+        specialArgs = { inherit inputs username; };
         modules = [
           ./hosts/cyx
           {
