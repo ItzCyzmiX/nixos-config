@@ -36,6 +36,8 @@
       url = "github:vague-theme/vague-gtk";
       flake = false;
     };
+
+    lazyvim.url = "github:pfassina/lazyvim-nix";
   };
 
   outputs =

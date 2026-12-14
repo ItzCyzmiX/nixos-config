@@ -2,8 +2,8 @@
 
 {
   imports = [
-
     ./defaultapps.nix
+    ./nvim.nix
     ./fastfetch.nix
     ./discord.nix
     ./firefox.nix
