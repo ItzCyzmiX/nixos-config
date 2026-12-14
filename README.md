@@ -17,13 +17,14 @@ This is a personal config, so it may not be suitable for everyone, feel free to 
 - **Shell:** [fish][fish] + [starship][starship]
 - **Text Editor:** [Zed][Zed]
 - **File Manager:** [Nautilus][Nautilus]
-- **Fonts:** [Ioskeley Mono NF][Ioskeley Mono] + [Inter NF][Inter]
+- **Fonts:** [Ioskeley Mono NF][Ioskeley Mono]
 - **Color Scheme:** [Vague][Vague]
 - **Lockscreen:** [Hyprlock][Hyprlock]
 - **Image Viewer:** [qimgv][qimgv]
 - **Media Player:** [vlc][vlc]
 - **Screen Recording:** [wl-screenrec][wl-screenrec]
-- **Clipboard:** [grim][grim] + [slurp][slurp]
+- **Screenshots:** [grim][grim] + [slurp][slurp]
+- **Clipoard** [wl-copy][wl-copy]
 - **Color Picker:** [hyprpicker][hyprpicker]
 
 # Thanks to
@@ -39,7 +40,6 @@ This is a personal config, so it may not be suitable for everyone, feel free to 
 [Zed]: https://zed.dev/
 [Nautilus]: https://apps.gnome.org/Nautilus/
 [Ioskeley Mono]: https://github.com/ahatem/IoskeleyMono
-[Inter]: https://rsms.me/inter/
 [Vague]: https://github.com/vague-theme/vague-kitty
 [Hyprlock]: https://github.com/hyprwm/hyprlock
 [qimgv]: https://github.com/easymodo/qimgv
@@ -48,3 +48,4 @@ This is a personal config, so it may not be suitable for everyone, feel free to 
 [grim]: https://sr.ht/~emersion/grim/
 [slurp]: https://github.com/emersion/slurp
 [hyprpicker]: https://github.com/hyprwm/hyprpicker
+[wl-copy]: https://github.com/bugaevc/wl-clipboard
