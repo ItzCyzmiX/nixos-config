@@ -13,7 +13,7 @@
     ./disks.nix
     ./linked-libs.nix
     ./sddm.nix
-    ./sonora.nix
+    ./nix.nix
     ./localsend.nix
     ./home.nix
     ./hyprland.nix
