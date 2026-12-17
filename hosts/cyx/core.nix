@@ -28,6 +28,8 @@
     extraGroups = [
       "networkmanager"
       "wheel"
+      "audio"
+      "jackaudio"
     ];
   };
 

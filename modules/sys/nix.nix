@@ -1,4 +1,4 @@
-{ ... }: {
+{ inputs, ... }: {
   nix.settings = {
     substituters = [
       "https://nix-gaming.cachix.org"
@@ -12,5 +12,8 @@
       "sonora.cachix.org-1:qbPeDsvZPbwUWHpQS5Oe0bjz5oHAVscHem+MCzwrc9Q="
 
     ];
+  };
+  nixpkgs = {
+    overlays = [ inputs.spotx-nix.overlays.default ];
   };
 }
