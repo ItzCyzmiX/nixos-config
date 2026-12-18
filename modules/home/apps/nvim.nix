@@ -4,6 +4,7 @@
     enable = true;
     extras = {
       lang.nix.enable = true;
+      lang.rust.enable = true;
     };
     extraPackages = with pkgs; [
       nixd
@@ -22,10 +23,10 @@
             lazy = false,
             priority = 1000,
             opts = {
-              transparent = false,
+              transparent = true,
             },
           },
-          {
+         {
             "LazyVim/LazyVim",
             opts = {
               colorscheme = "vague",

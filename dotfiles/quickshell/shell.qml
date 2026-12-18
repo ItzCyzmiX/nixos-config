@@ -203,7 +203,7 @@ ShellRoot {
                     id: trayChip
                     visible: trayRepeater.count > 0
                     implicitWidth: trayRow.implicitWidth + 30
-                    implicitHeight: 30
+                    implicitHeight: 31
                     color: root.bgSurface
                     border.width: 2
                     border.color: root.borderSubtle
@@ -220,8 +220,8 @@ ShellRoot {
                             delegate: Item {
                                 id: trayDelegate
                                 required property var modelData
-                                implicitWidth: 18
-                                implicitHeight: 18
+                                implicitWidth: 17
+                                implicitHeight: 17
 
                                 QsMenuAnchor {
                                     id: menuAnchor
