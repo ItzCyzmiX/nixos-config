@@ -14,7 +14,7 @@
       font_size = 20;
       window_padding_width = 18;
       cursor_trail = 1;
-      background_opacity = 0.76;
+      background_opacity = 0.6;
     };
 
     extraConfig = "include themes/vague.conf";
