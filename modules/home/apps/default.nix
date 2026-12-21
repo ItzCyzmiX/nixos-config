@@ -15,5 +15,6 @@
     ./fish.nix
     ./spotx.nix
     ./vicinae.nix
+    ./obsidian.nix
   ];
 }
