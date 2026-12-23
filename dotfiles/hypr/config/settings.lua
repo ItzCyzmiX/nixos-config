@@ -72,7 +72,7 @@ hl.config({
         touchpad = {
             natural_scroll = true,
         },
-        sensitivity = -0.05,
+        sensitivity = -0.06,
         accel_profile = "flat",
     },
     render = {
