@@ -99,22 +99,6 @@
         "type": "github"
       }
     },
-    "flake-compat_3": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1767039857,
-        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
-        "owner": "NixOS",
-        "repo": "flake-compat",
-        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "repo": "flake-compat",
-        "type": "github"
-      }
-    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -432,7 +416,6 @@
         "nixpkgs": "nixpkgs_4",
         "silentSDDM": "silentSDDM",
         "sonora": "sonora",
-        "spotx-nix": "spotx-nix",
         "vague-gtk-src": "vague-gtk-src",
         "vicinae": "vicinae",
         "vicinae-extensions": "vicinae-extensions"
@@ -561,44 +544,6 @@
         "type": "github"
       }
     },
-    "spotx-bash": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1796841374,
-        "narHash": "sha256-NgksFHkaczp0sDYa/Kq00pVST2n3g9g7sNX90eIqX/w=",
-        "owner": "SpotX-Official",
-        "repo": "SpotX-Bash",
-        "rev": "fad6f7e3c41658cf95cf5ed4a40d87e218b28cea",
-        "type": "github"
-      },
-      "original": {
-        "owner": "SpotX-Official",
-        "repo": "SpotX-Bash",
-        "type": "github"
-      }
-    },
-    "spotx-nix": {
-      "inputs": {
-        "flake-compat": "flake-compat_2",
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "spotx-bash": "spotx-bash"
-      },
-      "locked": {
-        "lastModified": 1797455398,
-        "narHash": "sha256-bq1G8Z2iGfg+HwRBS/jFkdHBXRtVQSQodW25wk0KoEU=",
-        "owner": "SpotX-Official",
-        "repo": "SpotX-Nix",
-        "rev": "cf97cad078fa4f23131aa002cb184fa0544a3df8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "SpotX-Official",
-        "repo": "SpotX-Nix",
-        "type": "github"
-      }
-    },
     "steamidra": {
       "flake": false,
       "locked": {
@@ -709,7 +654,7 @@
     },
     "vicinae-extensions": {
       "inputs": {
-        "flake-compat": "flake-compat_3",
+        "flake-compat": "flake-compat_2",
         "nixpkgs": [
           "nixpkgs"
         ],

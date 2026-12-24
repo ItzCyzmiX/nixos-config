@@ -36,10 +36,6 @@
       url = "github:vague-theme/vague-gtk";
       flake = false;
     };
-    spotx-nix = {
-      url = "github:SpotX-Official/SpotX-Nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     lazyvim.url = "github:pfassina/lazyvim-nix";
   };
 
