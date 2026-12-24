@@ -19,12 +19,12 @@
       colorscheme = ''
         return {
           {
-            "vague-theme/vague.nvim",
+            "vague-theme/vague.vim",
             lazy = false,
             priority = 1000,
-            opts = {
+            opts = { 
               transparent = true,
-            },
+            }
           },
          {
             "LazyVim/LazyVim",
