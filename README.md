@@ -1,4 +1,5 @@
 # Screenshots
+<img width="2304" height="1296" alt="image" src="https://github.com/user-attachments/assets/cfd32639-9d28-4488-bded-d31e65c6b643" />
 
 # Notes
 
