@@ -23,7 +23,7 @@
       logo = {
         source = "~/.config/fastfetch/ascii.txt";
         color = {
-          "1" = "#C7BFE6";
+          "1" = "#b8925f";
         };
       };
       display = {
