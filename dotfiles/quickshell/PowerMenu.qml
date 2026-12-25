@@ -9,11 +9,11 @@ ShellRoot {
     id: root
 
     // Palette matching the bar
-    readonly property color bgSurface: "#1a1726"
-    readonly property color bgVoid: "#13111c"
-    readonly property color borderSubtle: "#2c2740"
-    readonly property color fgPrimary: "#c7bfe6"
-    readonly property color fgMuted: "#7a7296"
+    readonly property color bgSurface: "#1f1f1f"
+    readonly property color bgVoid: "#1f1f1f"
+    readonly property color borderSubtle: "#474138"
+    readonly property color fgPrimary: "#cfc8ba"
+    readonly property color fgMuted: "#e6e0d3"
     readonly property string fontFamily: "IoskeleyMono Nerd Mono"
 
     readonly property var actions: [

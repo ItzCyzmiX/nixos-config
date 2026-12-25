@@ -13,7 +13,7 @@
     ./localsend.nix
     ./kitty.nix
     ./fish.nix
-    ./vicinae.nix
     ./obsidian.nix
+    ./rofi.nix
   ];
 }

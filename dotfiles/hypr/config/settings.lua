@@ -1,8 +1,7 @@
 TERMINAL        = "kitty"
 FILE_MANAGER    = "nautilus"
 BROWSER         = "firefox"
-LAUNCHER        = "vicinae toggle"
-
+LAUNCHER        = 'rofi -show drun -show-icons  -modi "drun,clip:rofi-cliphist"'
 MONITOR1        = ""
 MONITOR2        = ""
 MONITOR3        = ""
@@ -17,7 +16,7 @@ hl.monitor({
     output   = MONITOR1,
     mode     = "1920x1080@60",
     position = "auto",
-    scale    = 1,
+    scale    = 0.83,
 })
 
 hl.on("hyprland.start", function()
@@ -36,8 +35,8 @@ hl.config({
         extend_border_grab_area = 10,
         resize_on_border = true,
         col = {
-            active_border = "#AEAED1",
-            inactive_border = "rgba(0,0,0,0)",
+            active_border = "#a29584",
+            inactive_border = "#1f1f1f",
         },
     },
     decoration = {

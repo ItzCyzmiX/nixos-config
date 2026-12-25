@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./cliphist.nix
     ./luatools.nix
     ./desktop.nix
     ./dev.nix

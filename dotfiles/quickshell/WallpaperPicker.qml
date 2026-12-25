@@ -7,12 +7,12 @@ import Quickshell.Wayland
 ShellRoot {
     id: root
 
-    readonly property color cBg: "#0b0a0f"
-    readonly property color cPanel: "#15131c"
-    readonly property color cText: "#e8e2d4"
-    readonly property color cDim: "#6d6878"
-    readonly property color cAccent: "#b3123f"
-    readonly property color cGhost: "#00e5ff"
+    readonly property color cBg: "#1f1f1f"
+    readonly property color cPanel: "#1f1f1f"
+    readonly property color cText: "#cfc8ba"
+    readonly property color cDim: "#a29584"
+    readonly property color cAccent: "#b8925f"
+    readonly property color cGhost: "#1f1f1f"
     readonly property int radius: 0
 
 

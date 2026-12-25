@@ -17,11 +17,11 @@ ShellRoot {
     Osd {}
 
     // Vague colors
-    readonly property color bgSurface: "#1a1726"
-    readonly property color bgVoid: "#13111c"
-    readonly property color borderSubtle: "#2c2740"
-    readonly property color fgPrimary: "#c7bfe6"
-    readonly property color fgMuted: "#7a7296"
+    readonly property color bgSurface: "#1f1f1f"
+    readonly property color bgVoid: "#1f1f1f"
+    readonly property color borderSubtle: "#474138"
+    readonly property color fgPrimary: "#cfc8ba"
+    readonly property color fgMuted: "#e6e0d3"
     readonly property string fontFamily: "IoskeleyMono Nerd Mono"
 
     // Keeps the default sink's volume/mute properties live
@@ -47,7 +47,7 @@ ShellRoot {
             left: 10
             right: 10
         }
-        implicitHeight: 30
+        implicitHeight: 34
         color: "transparent"
 
         Item {
@@ -70,8 +70,8 @@ ShellRoot {
                         required property var modelData
                         readonly property bool isFocused: modelData.focused ?? modelData.active ?? false
 
-                        implicitWidth: Math.max(24, wsLabel.implicitWidth + 18)
-                        implicitHeight: 27
+                        implicitWidth: Math.max(24, wsLabel.implicitWidth + 20)
+                        implicitHeight: 30
                         color: isFocused ? root.fgPrimary : root.bgSurface
                         border.width: 2
                         border.color: isFocused ? root.fgPrimary : root.borderSubtle
@@ -82,7 +82,7 @@ ShellRoot {
                             text: wsDelegate.modelData.name || wsDelegate.modelData.id
                             color: wsDelegate.isFocused ? root.bgVoid : root.fgMuted
                             font.family: root.fontFamily
-                            font.pixelSize: 15
+                            font.pixelSize: 18
                             font.bold: wsDelegate.isFocused
                         }
 
@@ -108,8 +108,8 @@ ShellRoot {
             Rectangle {
                 anchors.centerIn: parent
                 color: root.bgSurface
-                implicitWidth: clockText.implicitWidth + 22
-                implicitHeight: clockText.implicitHeight + 10
+                implicitWidth: clockText.implicitWidth + 26
+                implicitHeight: clockText.implicitHeight + 14
                 border.color: root.borderSubtle
                 border.width: 4
 
@@ -120,7 +120,7 @@ ShellRoot {
                     text: Qt.formatDateTime(clock.date, "HH:mm")
                     color: root.fgPrimary
                     font.family: root.fontFamily
-                    font.pixelSize: 17
+                    font.pixelSize: 19
                     font.bold: true
                 }
             }
@@ -139,8 +139,8 @@ ShellRoot {
                     readonly property int pct: ready ? Math.round(sink.audio.volume * 100) : 0
 
                     visible: ready
-                    implicitWidth: volLabel.implicitWidth + 24
-                    implicitHeight: volLabel.implicitHeight + 13
+                    implicitWidth: volLabel.implicitWidth + 28
+                    implicitHeight: volLabel.implicitHeight + 16
                     color: root.bgSurface
                     border.width: 2
                     border.color: root.borderSubtle
@@ -160,7 +160,7 @@ ShellRoot {
                         text: icon + " " + vol.pct + "%"
                         color: vol.muted ? root.fgMuted : root.fgPrimary
                         font.family: root.fontFamily
-                        font.pixelSize: 13
+                        font.pixelSize: 15
                         font.bold: true
                     }
                 }
@@ -173,8 +173,8 @@ ShellRoot {
                     readonly property bool pluggedIn: !UPower.onBattery
 
                     visible: ready
-                    implicitWidth: batLabel.implicitWidth + 24
-                    implicitHeight: batLabel.implicitHeight + 13
+                    implicitWidth: batLabel.implicitWidth + 28
+                    implicitHeight: batLabel.implicitHeight + 16
                     color: root.bgSurface
                     border.width: 2
                     border.color: root.borderSubtle
@@ -194,7 +194,7 @@ ShellRoot {
                         text: icon + " " + batt.pct + "%"
                         color: batt.pluggedIn ? root.fgPrimary : (batt.pct <= 20 ? "#e0829d" : root.fgMuted)
                         font.family: root.fontFamily
-                        font.pixelSize: 13
+                        font.pixelSize: 15
                         font.bold: true
                     }
                 }
@@ -202,8 +202,8 @@ ShellRoot {
                 Rectangle {
                     id: trayChip
                     visible: trayRepeater.count > 0
-                    implicitWidth: trayRow.implicitWidth + 30
-                    implicitHeight: 31
+                    implicitWidth: trayRow.implicitWidth + 34
+                    implicitHeight: 34
                     color: root.bgSurface
                     border.width: 2
                     border.color: root.borderSubtle
@@ -239,7 +239,7 @@ ShellRoot {
                                 IconImage {
                                     anchors.fill: parent
                                     source: trayDelegate.modelData.icon
-                                    implicitSize: 18
+                                    implicitSize: 19
                                 }
 
                                 MouseArea {
