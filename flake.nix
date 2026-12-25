@@ -60,13 +60,13 @@
         modules = [ ./hosts/cyx ];
       };
 
-      homeConfigurations."cyzmix@cyz" = home-manager.lib.homeManagerConfiguration {
-        pkgs = {
+      homeConfigurations."cyzmix@cyx" = home-manager.lib.homeManagerConfiguration {
+        pkgs = import nixpkgs {
           system = "x86_64-linux";
           config.allowUnfree = true;
         };
         extraSpecialArgs = { inherit inputs; };
-        modules = [ ./home.nix ];
+        modules = [ ./modules/home/home.nix ];
       };
     };
 }
