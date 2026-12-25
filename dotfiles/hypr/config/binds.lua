@@ -53,7 +53,7 @@ hl.bind(mainMod .. " + SHIFT + F", function()
     hl.dispatch(hl.dsp.window.float({ action = "toggle" }))
     local win = hl.get_active_window()
     if win and win.floating then
-        hl.dispatch(hl.dsp.window.resize({ x = 1200, y = 800 }))
+        hl.dispatch(hl.dsp.window.resize({ x = 1850, y = 1050 }))
         hl.dispatch(hl.dsp.window.center())
     end
 end)

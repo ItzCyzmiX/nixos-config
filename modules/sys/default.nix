@@ -15,7 +15,6 @@
     ./sddm.nix
     ./nix.nix
     ./localsend.nix
-    ./home.nix
     ./hyprland.nix
     ./vicinae.nix
     ./env.nix

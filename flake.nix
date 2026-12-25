@@ -47,6 +47,7 @@
     inputs@{
       self,
       nixpkgs,
+      home-manager,
       ...
     }:
     let
@@ -57,6 +58,15 @@
         system = "x86_64-linux";
         specialArgs = { inherit inputs username; };
         modules = [ ./hosts/cyx ];
+      };
+
+      homeConfigurations."cyzmix@cyz" = home-manager.lib.homeManagerConfiguration {
+        pkgs = {
+          system = "x86_64-linux";
+          config.allowUnfree = true;
+        };
+        extraSpecialArgs = { inherit inputs; };
+        modules = [ ./home.nix ];
       };
     };
 }
