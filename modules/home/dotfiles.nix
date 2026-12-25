@@ -6,7 +6,7 @@ let
 in
 {
   xdg.configFile = {
-    "quickshell".source = link "quickshell";
+    #"quickshell".source = link "quickshell";
 
     "hypr/hyprland.lua".source = link "hypr/hyprland.lua";
     "hypr/config".source = link "hypr/config";

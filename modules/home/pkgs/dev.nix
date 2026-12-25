@@ -21,4 +21,5 @@
     # Editors
     zed-editor
   ];
+  home.sessionVariables.RUST_SRC_PATH = "${pkgs.rustPlatform.rustLibSrc}";
 }

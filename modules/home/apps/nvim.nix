@@ -22,7 +22,7 @@
             "vague-theme/vague.nvim",
             lazy = false,
             priority = 1000,
-            opts = { 
+            opts = {
               transparent = true,
             },
           },

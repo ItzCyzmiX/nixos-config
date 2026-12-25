@@ -27,7 +27,7 @@ import QtQuick.Layouts
         right: 18
       }
 
-      implicitWidth: 380
+      implicitWidth: 460
       implicitHeight: Math.max(1, columm.implicitHeight)
       color: "transparent"
 
@@ -55,7 +55,7 @@ import QtQuick.Layouts
             Layout.preferredHeight: fullHeight * shrink
             color: "#141415"
             border.width: 1
-            border.color: "#bb9dbd"
+            border.color: "#d1ad78"
 
             NumberAnimation {
                 id: closeAnim
@@ -98,7 +98,7 @@ import QtQuick.Layouts
                   Layout.fillWidth: true
                   text: card.modelData.summary
                   color: "#cdcdcd"
-                  font.pixelSize: 18
+                  font.pixelSize: 20
                   font.bold: true
                   elide: Text.ElideRight
                   maximumLineCount: 1
@@ -109,7 +109,7 @@ import QtQuick.Layouts
                   Layout.fillWidth: true
                   text: card.modelData.body
                   color: "#878787"
-                  font.pixelSize: 16
+                  font.pixelSize: 18
                   font.bold: true
                   wrapMode: Text.WordWrap
                   maximumLineCount: 5
