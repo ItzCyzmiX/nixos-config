@@ -21,8 +21,8 @@ window {
     border-color: @border-col;
     border-radius: 0px;
 }
-listview { lines: 12; }                     /* was 8: taller */
-element-icon { size: 28px; }
+listview { lines: 12; }
+element-icon { size: 34px; }
 
 mainbox { padding: 16px; spacing: 12px; children: [ inputbar, listview, mode-switcher ]; }
 inputbar {

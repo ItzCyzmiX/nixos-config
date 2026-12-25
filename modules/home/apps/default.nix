@@ -3,6 +3,7 @@
 {
   imports = [
     ./defaultapps.nix
+    ./bar.nix
     ./retro-arch.nix
     ./nvim.nix
     ./fastfetch.nix

@@ -16,7 +16,6 @@
     ./nix.nix
     ./localsend.nix
     ./hyprland.nix
-    ./vicinae.nix
     ./env.nix
     ./nh.nix
   ];

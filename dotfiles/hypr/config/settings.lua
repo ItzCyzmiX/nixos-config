@@ -1,7 +1,7 @@
 TERMINAL        = "kitty"
 FILE_MANAGER    = "nautilus"
 BROWSER         = "firefox"
-LAUNCHER        = 'rofi -show drun -show-icons  -modi "drun,clip:rofi-cliphist"'
+LAUNCHER        = 'rofi -show drun -show-icons -modi "drun,clip:rofi-cliphist"'
 MONITOR1        = ""
 MONITOR2        = ""
 MONITOR3        = ""

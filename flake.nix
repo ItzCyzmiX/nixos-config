@@ -21,14 +21,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    vicinae = {
-      url = "github:vicinaehq/vicinae";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    vicinae-extensions = {
-      url = "github:vicinaehq/extensions";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     # fixed by nuexq
     nix-crab.url = "path:/home/cyzmix/nix-crab";
 
@@ -36,11 +28,13 @@
       url = "github:vague-theme/vague-gtk";
       flake = false;
     };
-    spotx-nix = {
-      url = "github:SpotX-Official/SpotX-Nix";
+    lazyvim.url = "github:pfassina/lazyvim-nix";
+
+    bar = {
+      url = "git+https://tangled.org/cyzmix.tngl.sh/bar";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    lazyvim.url = "github:pfassina/lazyvim-nix";
+
   };
 
   outputs =
