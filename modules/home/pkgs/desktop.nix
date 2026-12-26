@@ -18,7 +18,6 @@
     hypridle
     hyprlock
     hyprshutdown
-    quickshell
 
     # Files and images
     nautilus
