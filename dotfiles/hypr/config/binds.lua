@@ -17,8 +17,8 @@ hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))
 
 hl.bind(mainMod .. " + Left", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + Right", hl.dsp.focus({ direction = "right" }))
-hl.bind(mainMod .. " + Up", hl.dsp.focus({ direction = "up" }))
-hl.bind(mainMod .. " + Down", hl.dsp.focus({ direction = "down" }))
+hl.bind(mainMod .. " + Up", hl.dsp.window.resize({x = 30, y = 0, relative = true} ), { repeating = true })
+hl.bind(mainMod .. " + Down", hl.dsp.window.resize({x = -30, y = 0, relative = true} ), { repeating = true })
 hl.bind("ALT + Tab", hl.dsp.window.cycle_next())
 
 hl.bind(mainMod .. " + SHIFT + Up", hl.dsp.window.move({ direction = "u" }))
