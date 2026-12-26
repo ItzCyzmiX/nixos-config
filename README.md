@@ -1,4 +1,5 @@
 # Screenshots
+
 <img width="2304" height="1296" alt="image" src="https://github.com/user-attachments/assets/cfd32639-9d28-4488-bded-d31e65c6b643" />
 
 # Notes
@@ -8,7 +9,7 @@ This is a personal config, so it may not be suitable for everyone, feel free to 
 # Components
 
 - **Window Manager:** [Hyprland][Hyprland]
-- **Bar:** [Guido][Guido]
+- **Bar / Notifications / Tray:** The UI for the shell was made in [Guido][Guido]. The hyprland and notification daemon are made in Rust, check it out [here](https://tangled.org/cyzmix.tngl.sh/bar)
 - **Application Launcher:** [rofi][rofi]
 - **Terminal Emulator:** [Kitty][Kitty]
 - **Shell:** [fish][fish] + [starship][starship]
@@ -30,7 +31,7 @@ This is a personal config, so it may not be suitable for everyone, feel free to 
 
 [Hyprland]: https://hypr.land/
 [Guido]: https://github.com/MalpenZibo/guido
-[rofi]:  https://github.com/davatorium/rofi
+[rofi]: https://github.com/davatorium/rofi
 [Kitty]: https://sw.kovidgoyal.net/kitty/
 [fish]: https://fishshell.com/
 [starship]: https://starship.rs/
