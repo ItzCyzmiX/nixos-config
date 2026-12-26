@@ -34,7 +34,7 @@ hl.config({
         extend_border_grab_area = 10,
         resize_on_border = true,
         col = {
-            active_border = "#a29584",
+            active_border = "rgba(172, 160, 207, 0.9)",
             inactive_border = "#1f1f1f",
         },
     },

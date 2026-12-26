@@ -19,17 +19,14 @@
       colorscheme = ''
         return {
           {
-            "vague-theme/vague.nvim",
+            "mellow-theme/mellow.nvim",
             lazy = false,
             priority = 1000,
-            opts = {
-              transparent = true,
-            },
           },
-         {
+          {
             "LazyVim/LazyVim",
             opts = {
-              colorscheme = "vague",
+              colorscheme = "mellow"
             },
           },
         }

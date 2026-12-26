@@ -1,0 +1,49 @@
+* {
+    bg: #161617;
+    surface: #2A2A2D;
+    overlay: #3c3b3e;
+    border-col: #9C92BC;
+    muted: #757580;
+    fg: #cfc8ba;
+    bright: #C1C0D4;
+    accent: #EA83A5;
+    urgent-col: #EA83A5;
+
+    background-color: transparent;
+    text-color: @fg;
+    font: "IoskeleyMono Nerd Font Mono 14";
+}
+window {
+    width: 800px;
+    background-color: @bg;
+    border: 1px;
+    border-color: @border-col;
+    border-radius: 0px;
+}
+listview { lines: 12; }
+element-icon { size: 34px; }
+
+mainbox { padding: 16px; spacing: 12px; children: [ inputbar, listview, mode-switcher ]; }
+inputbar {
+    padding: 10px 14px;
+    spacing: 10px;
+    background-color: @surface;
+    border-radius: 4px;
+    children: [ prompt, entry ];
+}
+prompt { text-color: @accent; }
+entry { placeholder: "search..."; placeholder-color: @muted; text-color: @bright; }
+listview { lines: 8; columns: 1; spacing: 4px; fixed-height: true; scrollbar: false; }
+element { padding: 8px 12px; spacing: 12px; border-radius: 4px; }
+element normal.normal, element alternate.normal { background-color: transparent; text-color: @fg; }
+element normal.urgent, element alternate.urgent { text-color: @urgent-col; }
+element normal.active, element alternate.active { text-color: @accent; }
+element selected.normal, element selected.active, element selected.urgent {
+    background-color: @overlay;
+    text-color: @bright;
+}
+element-icon { size: 22px; }
+element-text { text-color: inherit; vertical-align: 0.5; }
+mode-switcher { spacing: 8px; }
+button { padding: 6px; text-color: @muted; border-radius: 4px; }
+button selected { background-color: @surface; text-color: @accent; }
