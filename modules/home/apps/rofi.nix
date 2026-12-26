@@ -12,7 +12,7 @@ in
   home.packages = [ rofi-cliphist ];
   programs.rofi = {
     enable = true;
-    theme = ./themes/mellow.rasi;
+    theme = ./themes/ash-and-bone.rasi;
 
   };
 }

@@ -27,6 +27,7 @@
     shell = pkgs.fish;
     extraGroups = [
       "networkmanager"
+      "input"
       "wheel"
       "audio"
       "jackaudio"

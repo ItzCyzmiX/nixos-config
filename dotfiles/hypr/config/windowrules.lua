@@ -146,3 +146,19 @@ hl.window_rule({
     float = true,
     center = true,
 })
+
+
+
+local shrunk = false
+local normal_gaps_out = 20
+local shrunk_gaps_out = { top = 150, bottom = 150, left = 300, right = 300 }
+
+hl.bind("SUPER + Z", function()
+    local ws = hl.get_active_workspace()
+    if not ws then return end
+    shrunk = not shrunk
+    hl.workspace_rule({
+        workspace = ws.addressable_name,
+        gaps_out = shrunk and { top = 100, bottom = 100, left = 100, right = 100 } or normal_gaps_out
+    })
+end)

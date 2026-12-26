@@ -19,11 +19,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798296125,
-        "narHash": "sha256-DK/XQK5WOY3c7nvMVwCQrAw/uf1sTyrQ6enEg/wzvLY=",
+        "lastModified": 1798316422,
+        "narHash": "sha256-wonhdPth0WkTXH8gDkCDoxtmWb1tSbHymkn1qJEO3dk=",
         "ref": "refs/heads/main",
-        "rev": "cea4d61368030d9cbcb7e17206de567c0320489e",
-        "revCount": 5,
+        "rev": "cdafd8e2c33f0a41aa6e5187a6d75fd7f2a68871",
+        "revCount": 7,
         "type": "git",
         "url": "https://tangled.org/cyzmix.tngl.sh/bar"
       },
@@ -383,7 +383,8 @@
         "nixpkgs": "nixpkgs_4",
         "silentSDDM": "silentSDDM",
         "sonora": "sonora",
-        "vague-gtk-src": "vague-gtk-src"
+        "vague-gtk-src": "vague-gtk-src",
+        "wayvibes": "wayvibes"
       }
     },
     "rust-overlay": {
@@ -539,6 +540,26 @@
       "original": {
         "owner": "vague-theme",
         "repo": "vague-gtk",
+        "type": "github"
+      }
+    },
+    "wayvibes": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788593288,
+        "narHash": "sha256-IcepGIoi5QqjYvnyNfkZ/d09/hTA5GpvHugmjvKh+MQ=",
+        "owner": "sahaj-b",
+        "repo": "wayvibes",
+        "rev": "ff2042eef16c94bda6b14d6f87dc9287ab75bcf3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sahaj-b",
+        "repo": "wayvibes",
         "type": "github"
       }
     }
