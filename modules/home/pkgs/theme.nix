@@ -53,9 +53,9 @@ in
   home.pointerCursor = {
     enable = true;
     gtk.enable = true;
-    package = pkgs.catppuccin-cursors.mochaDark;
-    name = "catppuccin-mocha-dark-cursors";
-    size = 28;
+    package = pkgs.capitaine-cursors;
+    name = "capitaine-cursors";
+    size = 40;
   };
 
   home.packages = with pkgs; [
