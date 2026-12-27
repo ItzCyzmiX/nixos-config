@@ -34,7 +34,6 @@
       url = "git+https://tangled.org/cyzmix.tngl.sh/bar";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
   };
 
   outputs =

@@ -383,8 +383,7 @@
         "nixpkgs": "nixpkgs_4",
         "silentSDDM": "silentSDDM",
         "sonora": "sonora",
-        "vague-gtk-src": "vague-gtk-src",
-        "wayvibes": "wayvibes"
+        "vague-gtk-src": "vague-gtk-src"
       }
     },
     "rust-overlay": {
@@ -540,26 +539,6 @@
       "original": {
         "owner": "vague-theme",
         "repo": "vague-gtk",
-        "type": "github"
-      }
-    },
-    "wayvibes": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1788593288,
-        "narHash": "sha256-IcepGIoi5QqjYvnyNfkZ/d09/hTA5GpvHugmjvKh+MQ=",
-        "owner": "sahaj-b",
-        "repo": "wayvibes",
-        "rev": "ff2042eef16c94bda6b14d6f87dc9287ab75bcf3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "sahaj-b",
-        "repo": "wayvibes",
         "type": "github"
       }
     }
