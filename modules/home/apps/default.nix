@@ -16,6 +16,5 @@
     ./fish.nix
     ./obsidian.nix
     ./rofi.nix
-    ./wayvibes.nix
   ];
 }

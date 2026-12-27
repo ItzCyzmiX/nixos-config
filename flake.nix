@@ -35,11 +35,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    wayvibes = {
-      url = "github:sahaj-b/wayvibes";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
   };
 
   outputs =
