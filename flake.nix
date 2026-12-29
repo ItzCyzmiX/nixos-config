@@ -34,6 +34,11 @@
       url = "git+https://tangled.org/cyzmix.tngl.sh/bar";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    cordial = {
+      url = "git+https://github.com/luohoa97/cordial";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

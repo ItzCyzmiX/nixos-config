@@ -5,11 +5,19 @@
     extras = {
       lang.nix.enable = true;
       lang.rust.enable = true;
+      lang.clangd.enable = true;
+      lang.go.enable = true;
     };
     extraPackages = with pkgs; [
       nixd
+      golangci-lint
       nixfmt
+      gopls
     ];
+    treesitterParsers = with pkgs.vimPlugins.nvim-treesitter.grammarPlugins; [
+      cpp
+    ];
+
     config = {
       options = ''
         vim.opt.relativenumber = false

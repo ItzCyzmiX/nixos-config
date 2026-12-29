@@ -14,7 +14,7 @@
       font_size = 22;
       window_padding_width = 18;
       cursor_trail = 1;
-      background_opacity = 0.67;
+      background_opacity = 0.73;
     };
 
     extraConfig = "include themes/ash-and-bone.conf";

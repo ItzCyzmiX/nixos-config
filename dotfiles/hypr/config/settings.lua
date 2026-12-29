@@ -38,15 +38,21 @@ hl.config({
             inactive_border = "#1f1f1f",
         },
     },
+    misc = {
+        disable_hyprland_logo = true,
+        disable_splash_rendering = true,
+    },
     decoration = {
+        shadow = {
+            enabled = false,
+        },
         dim_special = 0.3,
         rounding = 0,
         active_opacity = 1,
         inactive_opacity = 0.67,
         fullscreen_opacity = 1,
         blur = {
-            size = 5,
-            passes = 3,
+            enabled=false,
         },
     },
 })
@@ -74,7 +80,7 @@ hl.config({
         accel_profile = "flat",
     },
     render = {
-        direct_scanout = 2,
+        direct_scanout = 1,
     },
     xwayland = {
         force_zero_scaling = true

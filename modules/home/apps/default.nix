@@ -16,5 +16,6 @@
     ./fish.nix
     ./obsidian.nix
     ./rofi.nix
+    ./yazi.nix
   ];
 }
