@@ -17,6 +17,7 @@
     ./localsend.nix
     ./hyprland.nix
     ./env.nix
+    ./cordial.nix
     ./nh.nix
   ];
 }

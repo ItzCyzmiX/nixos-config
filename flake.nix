@@ -39,6 +39,7 @@
       url = "git+https://github.com/luohoa97/cordial";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
   };
 
   outputs =
@@ -63,7 +64,7 @@
           system = "x86_64-linux";
           config.allowUnfree = true;
         };
-        extraSpecialArgs = { inherit inputs; };
+        extraSpecialArgs = { inherit inputs username; };
         modules = [ ./modules/home/home.nix ];
       };
     };
