@@ -24,6 +24,15 @@
       '';
     };
     plugins = {
+      dashboard = inputs.lazyvim.lib.lazyConfig {
+        plugin = "folke/snacks.nvim";
+        opts.dashboard = {
+          preset.header = builtins.readFile ./ascii.txt;
+          sections = [
+            { section = "header"; }
+          ];
+        };
+      };
       colorscheme = ''
         return {
           {
