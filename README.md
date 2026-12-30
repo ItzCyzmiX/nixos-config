@@ -1,6 +1,6 @@
 # Screenshots
 
-<img width="2304" height="1296" alt="image" src="https://github.com/user-attachments/assets/cfd32639-9d28-4488-bded-d31e65c6b643" />
+<img width="2304" height="1296" alt="image" src="https://github.com/user-attachments/assets/61799832-c480-4cd8-8fa7-558de222b4eb" />
 
 # Notes
 
@@ -13,10 +13,10 @@ This is a personal config, so it may not be suitable for everyone, feel free to 
 - **Application Launcher:** [rofi][rofi]
 - **Terminal Emulator:** [Kitty][Kitty]
 - **Shell:** [fish][fish] + [starship][starship]
-- **Text Editor:** [Zed][Zed]
-- **File Manager:** [Nautilus][Nautilus]
+- **Text Editor:** [Zed][Zed] + [neovim][neovim]
+- **File Manager:** [Nautilus][Nautilus] + [yazi][yazi]
 - **Fonts:** [Ioskeley Mono NF][Ioskeley Mono]
-- **Color Scheme:** [Vague][Vague]
+- **Color Scheme:** [Vague][Vague] + [mellow][mellow]
 - **Lockscreen:** [Hyprlock][Hyprlock]
 - **Image Viewer:** [qimgv][qimgv]
 - **Media Player:** [vlc][vlc]
@@ -36,9 +36,12 @@ This is a personal config, so it may not be suitable for everyone, feel free to 
 [fish]: https://fishshell.com/
 [starship]: https://starship.rs/
 [Zed]: https://zed.dev/
+[neovim]: https://neovim.io/
 [Nautilus]: https://apps.gnome.org/Nautilus/
+[yazi]: https://yazi-rs.github.io/
 [Ioskeley Mono]: https://github.com/ahatem/IoskeleyMono
 [Vague]: https://github.com/vague-theme/vague-kitty
+[mellow]: https://github.com/mellow-theme/
 [Hyprlock]: https://github.com/hyprwm/hyprlock
 [qimgv]: https://github.com/easymodo/qimgv
 [vlc]: https://www.videolan.org/vlc/
