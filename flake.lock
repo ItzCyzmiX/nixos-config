@@ -19,11 +19,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798656641,
-        "narHash": "sha256-xs3lcmImcn/Bma0zuF/SWvEylchgsMKRe3OMX9uPow4=",
+        "lastModified": 1798718182,
+        "narHash": "sha256-ai/OUrmbMpNVPuT49rvBQx/4R6RAbmpNhoGz+sLNzLQ=",
         "ref": "refs/heads/main",
-        "rev": "69334f0356475bb3f52a2541602fdf4de50bd115",
-        "revCount": 10,
+        "rev": "e718e801c3f26d9f4a8904adf255c38430f926c5",
+        "revCount": 11,
         "type": "git",
         "url": "https://tangled.org/cyzmix.tngl.sh/bar"
       },
