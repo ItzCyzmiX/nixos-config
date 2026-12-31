@@ -66,9 +66,7 @@ hl.bind("CONTROL + ALT + Delete", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " 
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(launchPrefix .. LAUNCHER))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd(launchPrefix .. "qs -n -p ~/.config/quickshell/PowerMenu.qml"))
-hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. ' --title "recorder" record'))
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd('pkill -f "' .. TERMINAL .. ' --title recorder"'))
-
+hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(launchPrefix .. "record"))
 
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+ -l 1"),
     { locked = true, repeating = true })
