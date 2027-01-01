@@ -36,14 +36,19 @@
       colorscheme = ''
         return {
           {
-            "mellow-theme/mellow.nvim",
+            "wnkz/monoglow.nvim",
             lazy = false,
             priority = 1000,
+            opts = {
+             on_colors = function(colors)
+                colors.glow = "#fd1b7c"
+              end,
+            },
           },
           {
-            "LazyVim/LazyVim",
+          "LazyVim/LazyVim",
             opts = {
-              colorscheme = "mellow"
+              colorscheme = "monoglow-lack"
             },
           },
         }

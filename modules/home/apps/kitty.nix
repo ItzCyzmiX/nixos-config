@@ -1,7 +1,7 @@
 { pkgs, ... }:
 {
-  xdg.configFile."kitty/themes/ash-and-bone.conf" = {
-    source = ./themes/ash-and-bone.conf;
+  xdg.configFile."kitty/themes/monoglow.conf" = {
+    source = ./themes/monoglow.conf;
     force = true;
   };
 
@@ -14,10 +14,10 @@
       font_size = 22;
       window_padding_width = 18;
       cursor_trail = 1;
-      background_opacity = 0.73;
+      background_opacity = 0.9;
     };
 
-    extraConfig = "include themes/ash-and-bone.conf";
+    extraConfig = "include themes/monoglow.conf";
 
   };
 }

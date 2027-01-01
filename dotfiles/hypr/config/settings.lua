@@ -34,7 +34,7 @@ hl.config({
         extend_border_grab_area = 10,
         resize_on_border = true,
         col = {
-            active_border = "rgba(209, 168, 108, 0.8)",
+            active_border = "rgba(255,  255, 255, 0.67)",
             inactive_border = "#1f1f1f",
         },
     },
@@ -52,7 +52,7 @@ hl.config({
         inactive_opacity = 0.67,
         fullscreen_opacity = 1,
         blur = {
-            enabled=false,
+            enabled = false,
         },
     },
 })
