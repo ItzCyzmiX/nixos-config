@@ -25,11 +25,10 @@ hl.bind(mainMod .. " + SHIFT + Up", hl.dsp.window.move({ direction = "u" }))
 hl.bind(mainMod .. " + SHIFT + Right", hl.dsp.window.move({ direction = "r" }))
 hl.bind(mainMod .. " + SHIFT + Left", hl.dsp.window.move({ direction = "l" }))
 hl.bind(mainMod .. " + SHIFT + Down", hl.dsp.window.move({ direction = "d" }))
-hl.bind(mainMod .. " + SHIFT + " .. digitCode(1), hl.dsp.window.move({ workspace = "1" }))
-hl.bind(mainMod .. " + SHIFT + " .. digitCode(2), hl.dsp.window.move({ workspace = "2" }))
-hl.bind(mainMod .. " + SHIFT + " .. digitCode(3), hl.dsp.window.move({ workspace = "3" }))
-hl.bind(mainMod .. " + SHIFT + " .. digitCode(4), hl.dsp.window.move({ workspace = "4" }))
-hl.bind(mainMod .. " + SHIFT + " .. digitCode(5), hl.dsp.window.move({ workspace = "5" }))
+
+for i = 1, NUM_WPM do 
+  hl.bind(mainMod .. " + SHIFT + " .. digitCode(i), hl.dsp.window.move({ workspace = tostring(i) }))
+end 
 
 
 hl.bind(mainMod .. " + SHIFT + mouse_up", hl.dsp.window.move({ monitor = "-1" }))
@@ -38,16 +37,6 @@ hl.bind(mainMod .. " + ALT + Right", hl.dsp.window.move({ workspace = "m+1" }))
 hl.bind(mainMod .. " + ALT + Left", hl.dsp.window.move({ workspace = "m-1" }))
 hl.bind(mainMod .. " + CONTROL + SHIFT + mouse_up", hl.dsp.window.move({ workspace = "m-1" }))
 hl.bind(mainMod .. " + CONTROL + SHIFT + mouse_down", hl.dsp.window.move({ workspace = "m+1" }))
-for i = 1, NUM_WPM do
-    local key = i % 10
-    hl.bind(mainMod .. " + SHIFT + CONTROL + " .. digitCode(key), hl.dsp.window.move({ workspace = "m~" .. i }))
-end
-for i = 1, NUM_WPM do
-    local key = i % 10
-    hl.bind(mainMod .. " + SHIFT + ALT + " .. digitCode(key),
-        hl.dsp.window.move({ workspace = "m~" .. i, follow = false }))
-end
-
 
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag())
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize())
@@ -68,8 +57,6 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(launchPrefix .. FILE_MANAGER))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(launchPrefix .. BROWSER))
 hl.bind("CONTROL + ALT + Delete", hl.dsp.exec_cmd(launchPrefix .. TERMINAL .. " -e btop"))
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(launchPrefix .. LAUNCHER))
-hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
-hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd(launchPrefix .. "qs -n -p ~/.config/quickshell/PowerMenu.qml"))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(launchPrefix .. "record"))
 
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+ -l 1"),
