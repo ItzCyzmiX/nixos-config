@@ -19,7 +19,7 @@
 }
 
 window {
-    width:            480px;
+    width:            580px;
     background-color: @bg;
     border:           1px;
     border-color:     @line;
